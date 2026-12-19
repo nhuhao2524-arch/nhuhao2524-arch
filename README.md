@@ -1,16 +1,15 @@
-## Hi there 👋
+# Xin chào! Mình là Trần Ngọc Như Hào 👋
 
-<!--
-**nhuhao2524-arch/nhuhao2524-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Giới thiệu:** Sinh viên năm thứ nhất ngành Công nghệ thông tin, Trường Đại học Giao thông Vận tải (UTC).
 
-Here are some ideas to get you started:
+🎯 **Mục tiêu nghề nghiệp:** Trở thành Kiểm thử viên phần mềm (Tester/QA), sau đó phát triển chuyên sâu theo hướng Kiểm thử tự động (Automation Testing).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ **Kỹ năng đang học:**
+- Ngôn ngữ & Cơ sở dữ liệu: Python cơ bản, SQL
+- Quy trình & Công cụ kiểm thử: Thiết kế test case, quản lý lỗi bằng Jira
+- Chứng chỉ mục tiêu: Ôn thi ISTQB Foundation Level (CTFL)
+
+🚀 **Kế hoạch gần nhất:** Hoàn thành dự án kiểm thử một website nhỏ và đăng tải toàn bộ tài liệu test case, báo cáo lỗi lên GitHub.
+
+📫 **Liên hệ:** nhuhao2524@gmail.com
+
